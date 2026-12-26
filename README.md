@@ -33,6 +33,10 @@ I build small, dependency-free Python tools for static security review: linters 
 | [workflow-guard](https://github.com/skycat-jing/workflow-guard) | GitHub Actions workflow hazards. |
 | [dockerfile-check](https://github.com/skycat-jing/dockerfile-check) | Dockerfile hardening. |
 | [secret-sentry](https://github.com/skycat-jing/secret-sentry) | Local secret scanner with redacted findings. |
+| [redisvet](https://github.com/skycat-jing/redisvet) | Redis `redis.conf` and ACL files: world bind, no password, default `nopass` user, dangerous commands. |
+| [mysqlvet](https://github.com/skycat-jing/mysqlvet) | MySQL/MariaDB `my.cnf` and SQL grants: open bind, `skip-grant-tables`, `ALL PRIVILEGES ON *.*`, remote root. |
+| [apachevet](https://github.com/skycat-jing/apachevet) | Apache httpd config: open forward proxy, public `.ht*` / document root, directory listing, old TLS. |
+| [secret-sweep](https://github.com/skycat-jing/secret-sweep) | Repository secret scan: likely credentials flagged by path, line and rule, with values redacted. |
 
 ## Also
 
